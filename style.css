@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background:#111; color:#fff; }
+.bar { display:flex; align-items:center; gap:12px; padding:10px 14px; background:#1b1b1b; position:sticky; top:0; z-index:10; }
+h1 { font-size:18px; margin:0; font-weight:600; opacity:.9; }
+button { padding:8px 14px; border:none; border-radius:8px; background:#4caf50; color:#fff; font-weight:600; cursor:pointer; }
+button:active { transform: translateY(1px); }
+#c { display:block; width:100vw; height:calc(100vh - 52px); }
